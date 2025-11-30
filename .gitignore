@@ -1,0 +1,11 @@
+.env
+.venv/
+matrix_rag/chroma_db/
+data/
+.idea
+__pycache__/
+*/__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd

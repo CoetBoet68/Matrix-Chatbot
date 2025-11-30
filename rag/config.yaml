@@ -1,0 +1,7 @@
+top_k: 5
+embedding_model: "text-embedding-3-small"
+llm_default: "gpt-4.1-mini"
+llm_choices:
+  - "gpt-4.1-mini"
+  - "gpt-4.1"
+  - "gpt-4.1-nano"
